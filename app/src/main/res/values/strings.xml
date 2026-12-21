@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Network Demo</string>
+    <string name="hint_url">https://example.com</string>
+    <string name="btn_fetch">Загрузить</string>
+    <string name="status_unknown">Состояние сети: неизвестно</string>
+    <string name="status_online">Состояние сети: онлайн</string>
+    <string name="status_offline">Состояние сети: нет подключения</string>
+    <string name="status_loading">Загрузка…</string>
+    <string name="status_http_code">Ответ HTTP: %1$d</string>
+    <string name="status_error">Ошибка</string>
+    <string name="error_invalid_url">URL должен начинаться с http:// или https://</string>
+    <string name="error_no_network">Нет подключения к сети</string>
+</resources>
